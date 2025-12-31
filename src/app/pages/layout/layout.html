@@ -1,0 +1,28 @@
+<div class="dashboard">
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <i class="bi bi-wallet2"></i>
+      <span>Fees Tracker</span>
+    </div>
+
+    <ul class="sidebar-menu">
+       <li routerLinkActive="active"><a routerLink="/dashboard"> <i class="bi bi-people"></i><span>DashBoard</span></a></li>
+        <li routerLinkActive="active"><a routerLink="/batch-master"> <i class="bi bi-people"></i><span>Batch Master</span></a></li>
+         <li routerLinkActive="active"><a routerLink="/layout"> <i class="bi bi-people"></i><span>layout</span></a></li>
+
+    </ul>
+    <div class="mt-3 d-flex gap-2">
+       <button type="button" class="btn btn-warning">{{loggedUserData?.email}}</button>
+       <button type="button" class="btn btn-danger" (click)="onLogOff()">Log Off</button>
+    </div>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="content">
+    <h2>Dashboard</h2>
+    <p>Welcome to Fees Tracker Pro</p>
+    
+  </main>
+</div>
+
